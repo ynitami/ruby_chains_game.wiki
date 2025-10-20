@@ -130,10 +130,4 @@ KPは、自分のターン中に、強力なアクションのために**消費*
 
 -----
 
-## 9\. FAQ / 用語集 (Glossary)
-
-*(別紙またはWebサイトに掲載)*
-
-  * よくある質問
-  * ゲーム内用語の解説 (truthy/falsey など)
-  * コードレビュー対象エラーの具体例
+## 9\. [FAQ / 用語集 (Glossary)](https://github.com/ynitami/ruby_chains_game/wiki/9.-FAQ---%E7%94%A8%E8%AA%9E%E9%9B%86-(Glossary))
