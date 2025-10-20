@@ -120,14 +120,6 @@ KPは、自分のターン中に、強力なアクションのために**消費*
 
 -----
 
-## 8\. カードリスト (Card Appendix)
-
-*(別紙またはWebサイトに掲載)*
-
-  * Rubyメソッドカードプール一覧 (全41種類)
-  * レシーバーカード一覧 (全10種類)
-  * 要求カード一覧 (全15種類)
-
------
+## 8\. [カードリスト (Card Appendix)](https://github.com/ynitami/ruby_chains_game/wiki/8.-%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88-(Card-Appendix))
 
 ## 9\. [FAQ / 用語集 (Glossary)](https://github.com/ynitami/ruby_chains_game/wiki/9.-FAQ---%E7%94%A8%E8%AA%9E%E9%9B%86-(Glossary))
